@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.log
+
+# Large local model/data artifacts should stay outside this repo.
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.zip
+*.gz
+
+.ipynb_checkpoints/
+.vscode/
+.idea/
